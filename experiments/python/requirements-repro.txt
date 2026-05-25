@@ -1,0 +1,9 @@
+matplotlib
+numpy
+pandas
+pillow
+torch
+torchvision
+kornia
+opencv-python
+click

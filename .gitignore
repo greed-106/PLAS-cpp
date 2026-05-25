@@ -1,0 +1,42 @@
+# Build outputs
+build/
+.xmake/
+compile_commands.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+
+# Local editor and agent state
+.vscode/
+.agents/
+.codex/
+
+# Generated experiment cache
+experiments/out/.matplotlib-cache/
+
+# Native binaries and libraries
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Experiment scratch outputs
+out/
+*.f32
+*.i32
+*.nsys-rep
+*.qdrep
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.DS_Store
+
+data/
+PLAS/
