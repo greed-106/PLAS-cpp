@@ -136,7 +136,7 @@ Seed: 42
 
 | 原图截断 | Python PLAS | C++/CUDA PLAS |
 | --- | --- | --- |
-| ![](experiments/out/starry_night_truncated.png) | ![](experiments/out/starry_night_python_plas.png) | ![](experiments/out/starry_night_cpp_plas.png) |
+| ![](docs/images/starry_night_truncated.png) | ![](docs/images/starry_night_python_plas.png) | ![](docs/images/starry_night_cpp_plas.png) |
 
 | image | side | Python CUDA | C++/CUDA | speedup | Python VAD | C++ VAD | C++ reorders |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -144,7 +144,7 @@ Seed: 42
 
 ### Runtime over size
 
-![](experiments/out/runtime_over_size.png)
+![](docs/images/runtime_over_size.png)
 
 | size | Python CUDA | C++/CUDA | speedup | Python VAD | C++ VAD | C++ reorders |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -159,7 +159,7 @@ Seed: 42
 
 ### VAD over improvementBreak
 
-![](experiments/out/vad_over_break.png)
+![](docs/images/vad_over_break.png)
 
 | ib_log | improvementBreak | Python CUDA | C++/CUDA | speedup | Python VAD | C++ VAD | C++ reorders |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

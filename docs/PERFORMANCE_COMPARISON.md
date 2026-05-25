@@ -49,7 +49,7 @@ xmake build
 
 ## Runtime Over Size
 
-图表：`experiments/out/runtime_over_size.png`
+图表：`docs/images/runtime_over_size.png`
 
 | size | Python CUDA | C++/CUDA | speedup | Python VAD | C++ VAD | C++ reorders |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -64,7 +64,7 @@ xmake build
 
 ## VAD Over Break
 
-图表：`experiments/out/vad_over_break.png`
+图表：`docs/images/vad_over_break.png`
 
 `improvementBreak` 越小，停止条件越宽松，reorder 次数越多。VAD 通常会继续下降，但收益逐渐变小。
 

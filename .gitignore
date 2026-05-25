@@ -14,8 +14,8 @@ __pycache__/
 .agents/
 .codex/
 
-# Generated experiment cache
-experiments/out/.matplotlib-cache/
+# Generated experiment outputs
+/experiments/out/
 
 # Native binaries and libraries
 *.o
@@ -26,7 +26,7 @@ experiments/out/.matplotlib-cache/
 *.exe
 
 # Experiment scratch outputs
-out/
+/out/
 *.f32
 *.i32
 *.nsys-rep
